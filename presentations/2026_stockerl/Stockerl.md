@@ -17,7 +17,7 @@ paginate: true
 **👨‍💻 Janosch Braukmann**
 
 **🐝 Imkerei**
-- Imkerausbildung 2024/2025 im Imkerverein Pfaffenhofen a.d.d Ilm
+- Imkerausbildung 2024/2025 im Imkerverein Pfaffenhofen a.d. Ilm
 - Derzeit zwei Bienenstöcke im Garten
 
 **💼 Beruflich**
@@ -36,7 +36,7 @@ paginate: true
 
 **🧠 Meine Überlegungen, als ich mit der Imkerei angefangen habe**
 
-- Eine Stockkarte auf Papier kann verloren gehen und muss extre eingepackt werden
+- Eine Stockkarte auf Papier kann verloren gehen und muss extra eingepackt werden
 -  Eine Stockkarte im Handy habe ich immer dabei
 
 **📱 Also habe ich verschiedene Apps ausprobiert**
@@ -120,14 +120,14 @@ p img {
 Code wird einmal geschrieben und läuft auf allen unterstützten Plattformen. Dadurch können eine Web und iOS Version später (relativ) einfach hinzugefügt werden.
 
 **💾 Offline-First mit SQLite + PostgreSQL**
-Eine SQLite-Datenbank auf Ihrem Gerät ermöglicht die offline Nutzung. PowerSync synchronisiert automatisch bei Internet mit einer PostgreSQL Datenbank.
+Eine SQLite-Datenbank auf dem Gerät ermöglicht die offline Nutzung. PowerSync synchronisiert automatisch bei Internet mit einer PostgreSQL Datenbank.
 
 **🔒 Supabase statt Firebase**
 Open Source Backend (kein Google Vendor Lock-in) stellt die  PostgreSQL mit Row Level Security bereit, so dass jeder nur seine eigenen Daten sieht.
 
 ---
 
-## Geplante Features
+## Aktuelle Entwicklung
 
 **📎 Erweiterte Verwaltungsfunktionen**
 
@@ -175,11 +175,11 @@ Dann schalte ich die E-Mail Adresse für den Test frei
 
 **2️⃣ Werde Tester in Google Play**
 
-Trete über den QR-Code zum Test bei und lade die App herunter
+Tritt über den QR-Code zum Test bei und lade die App herunter
 
 **3️⃣ Gib Feedback**
 
-Trete über den QR-Code der WhatsApp-Gruppe bei um informiert zu bleiben und Feedback zu geben
+Tritt über den QR-Code der WhatsApp-Gruppe bei um informiert zu bleiben und Feedback zu geben
 
 
 
