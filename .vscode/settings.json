@@ -2,6 +2,7 @@
     "markdown.marp.themes": [
         "./themes/janosch-braukmann.css",
         "./themes/39c3.css",
-        "./themes/stockerl.css"
+        "./themes/stockerl.css",
+        "./themes/40c3.css"
     ]
 }
