@@ -210,6 +210,29 @@ a {
     text-underline-offset: 0.15em;
 }
 
+/* Strikethrough, e.g. "~~Web~~ AI" */
+del,
+s {
+    text-decoration-color: var(--color-additional-04);
+    text-decoration-thickness: 0.08em;
+    opacity: 0.75;
+}
+
+/* Source citation line: <span class="src">https://…</span> */
+.src {
+    display: block;
+    font-size: 14px;
+    color: var(--color-neutral-muted);
+    word-break: break-all;
+}
+
+section.chapter .src,
+section.pink-bg .src,
+section.invert .src {
+    color: inherit;
+    opacity: 0.75;
+}
+
 /* ===== Code ===== */
 code {
     font-family: 'Hack', monospace;
@@ -519,15 +542,31 @@ section.pink-bg code {
     color: var(--color-dark);
 }
 
-/* Compact text for dense slides */
+/* Compact text for dense slides (`compact` is an alias) */
+section.compact,
 section.small {
     font-size: 20px;
 }
 
+section.compact h1,
 section.small h1 {
     font-size: 54px;
 }
 
+section.compact h2,
 section.small h2 {
     font-size: 28px;
+}
+
+section.compact table,
+section.small table {
+    font-size: 16px;
+    line-height: 1.25;
+}
+
+section.compact th,
+section.compact td,
+section.small th,
+section.small td {
+    padding: 5px 10px;
 }
