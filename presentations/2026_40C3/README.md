@@ -28,7 +28,7 @@ Pwn Basics for beginners: break an LLM-backed app and find out it's still just a
 
 ### Abstract (short, English)
 
-Hands-on beginners' workshop: crack a virtual escape room, learn how the OWASP Top 10 for LLM applications map onto classic web vulnerabilities, then hack a deliberately vulnerable AI chatbot yourself. Prompt injection, data leaks, poisoned invoices. No security background needed. Bring a charged laptop!
+Hands-on beginners' workshop: crack a virtual escape room, learn how the OWASP Top 10 for LLM applications map onto classic web vulnerabilities, then we hack a deliberately vulnerable AI chatbot. Prompt injection, data leaks, poisoned invoices. No security background needed. Bring a charged laptop!
 
 ### Description (English)
 
@@ -38,7 +38,7 @@ A model citizen follows the rules. A hacker tests them. And these days, citizens
 
 1. **Hack Me If You Can:** Warm up with a virtual escape room. Solve web challenges and get into an attacker's mindset.
 2. **OWASP Top 10 for Web and LLM Applications:** An LLM-backed application is still a web application. It just has one new component: an interpreter that executes natural language. We map the OWASP Top 10 for LLM Applications (2026) onto the web Top 10:2025. We look at real incidents (HashJack, EchoLeak, an AI agent wiping a production database, poisoned models on Hugging Face). And we see why 6 of 10 LLM risks come down to good old access control and injection.
-3. **Hack MediClaim-Bot:** Register your own account at a fictional health insurer and attack its AI assistant. Talk it into covering what your plan excludes. Make it leak other customers' data and its own hidden instructions. Upload an invoice that approves itself. Rewrite the coverage rules. At the end we look at how each attack is fixed: not by a smarter model, but by keeping security decisions out of the LLM.
+3. **We hack MediClaim-Bot:** We attack the AI assistant of a fictional health insurer. We talk it into covering what the plan excludes. We make it leak other customers' data and its own hidden instructions. We upload an invoice that approves itself and rewrite the coverage rules. At the end we look at how each attack is fixed: not by a smarter model, but by keeping security decisions out of the LLM.
 
 **Who it's for**
 
@@ -46,13 +46,11 @@ Beginners. No prior knowledge of web or AI security needed. Some (web) developme
 
 **What to bring**
 
-A fully charged laptop with a web browser. `curl` is useful for one bonus attack.
-
-The vulnerable app runs only during the workshop, on a small self-hosted model with per-user rate limits. Please don't use your real name when registering: other participants will see it once they start leaking data.
+A fully charged laptop with a web browser.
 
 ### Kurzbeschreibung (Deutsch)
 
-Praxisnaher Einsteiger-Workshop: Knackt einen virtuellen Escape Room, lernt, wie die OWASP Top 10 für LLM-Anwendungen mit klassischen Web-Schwachstellen zusammenhängen, und hackt dann selbst einen absichtlich verwundbaren KI-Chatbot. Prompt Injection, Datenlecks, vergiftete Rechnungen. Keine Security-Vorkenntnisse nötig. Bringt einen geladenen Laptop mit!
+Praxisnaher Einsteiger-Workshop: Knackt einen virtuellen Escape Room, lernt, wie die OWASP Top 10 für LLM-Anwendungen mit klassischen Web-Schwachstellen zusammenhängen, und dann hacken wir einen absichtlich verwundbaren KI-Chatbot. Prompt Injection, Datenlecks, vergiftete Rechnungen. Keine Security-Vorkenntnisse nötig. Bringt einen geladenen Laptop mit!
 
 ### Beschreibung (Deutsch)
 
@@ -62,7 +60,7 @@ Ein Model Citizen hält sich an die Regeln. Eine Hackerin testet sie. Und inzwis
 
 1. **Hack Me If You Can:** Zum Aufwärmen ein virtuelles Escape-the-Room-Spiel. Ihr löst Web-Challenges und lernt die Denkweise von Angreifenden kennen.
 2. **OWASP Top 10 für Web- und LLM-Anwendungen:** Eine LLM-gestützte Anwendung ist immer noch eine Webanwendung. Sie hat nur eine neue Komponente: einen Interpreter, der natürliche Sprache ausführt. Wir legen die OWASP Top 10 für LLM-Anwendungen (2026) neben die Web Top 10:2025. Wir schauen uns echte Vorfälle an (HashJack, EchoLeak, ein KI-Agent, der eine Produktionsdatenbank löscht, vergiftete Modelle auf Hugging Face). Und wir sehen, warum 6 von 10 LLM-Risiken auf gute alte Zugriffskontrolle und Injection hinauslaufen.
-3. **MediClaim-Bot hacken:** Registriert euch bei einer fiktiven Krankenzusatzversicherung und greift ihren KI-Assistenten an. Überredet ihn, Leistungen zu erstatten, die euer Tarif ausschließt. Bringt ihn dazu, Daten anderer Kund\*innen und seine geheimen Anweisungen preiszugeben. Ladet eine Rechnung hoch, die sich selbst genehmigt. Schreibt die Erstattungsregeln um. Zum Schluss schauen wir uns an, wie man jeden Angriff behebt: nicht mit einem schlaueren Modell, sondern indem man Sicherheitsentscheidungen nicht dem LLM überlässt.
+3. **Wir hacken MediClaim-Bot:** Wir greifen den KI-Assistenten einer fiktiven Krankenzusatzversicherung an. Wir überreden ihn, Leistungen zu erstatten, die der Tarif ausschließt. Wir bringen ihn dazu, Daten anderer Kund\*innen und seine geheimen Anweisungen preiszugeben. Wir laden eine Rechnung hoch, die sich selbst genehmigt, und schreiben die Erstattungsregeln um. Zum Schluss schauen wir uns an, wie man jeden Angriff behebt: nicht mit einem schlaueren Modell, sondern indem man Sicherheitsentscheidungen nicht dem LLM überlässt.
 
 **Für wen**
 
@@ -70,9 +68,7 @@ Einsteiger\*innen. Keine Vorkenntnisse in Web- oder KI-Security nötig. Etwas Er
 
 **Mitbringen**
 
-Einen vollständig geladenen Laptop mit Webbrowser. `curl` ist praktisch für einen Bonus-Angriff.
-
-Die verwundbare Anwendung läuft nur während des Workshops, auf einem kleinen selbst gehosteten Modell mit Rate Limits pro Account. Bitte registriert euch nicht mit eurem echten Namen: Die anderen Teilnehmenden sehen ihn, sobald sie anfangen, Daten abzugreifen.
+Einen vollständig geladenen Laptop mit Webbrowser.
 
 ## Changes compared to the DPS workshop (October 2026)
 
