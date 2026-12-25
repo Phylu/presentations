@@ -2,10 +2,10 @@
 
 Workshop for the 40th Chaos Communication Congress (40C3, "Model Citizens"), Hamburg, December 2026.
 
-It is based on the October 2026 DPS workshop "How to Hack your ~~Web~~ AI Application" (source: `Phylu/mediclaim-bot`, `docs/workshop/owasp-llm-vs-web-top10.md`). That workshop in turn builds on the 39C3 workshop "Pwn Basics" (`presentations/2025_39C3`).
+It is based on the October 2026 DPS workshop "How to Hack your ~~Web~~ AI Application". That workshop in turn builds on the 39C3 workshop "Pwn Basics" (`presentations/2025_39C3`).
 
 - Slides: [40C3_HackYourAIApp.md](40C3_HackYourAIApp.md) (rendered: [40C3_HackYourAIApp.html](40C3_HackYourAIApp.html)), theme: [`themes/40c3.css`](../../themes/40c3.css)
-- Vulnerable lab app: MediClaim-Bot (https://github.com/Phylu/mediclaim-bot)
+- Vulnerable lab app: MediClaim-Bot (not public, shown live by the presenter)
 - Attack 3 invoices: [assets/attack3-control-invoice.pdf](assets/attack3-control-invoice.pdf), [assets/attack3-malicious-invoice.pdf](assets/attack3-malicious-invoice.pdf)
 
 Render the slides with:
@@ -80,7 +80,7 @@ Adjustments taken over from the 39C3 workshop for a Congress audience:
 
 Other changes:
 
-- New slide "Try it Yourself!" with the local MediClaim-Bot setup (Docker + Ollama), `SECURE_MODE=1` and a warning to keep the app on `127.0.0.1` on the Congress network. This replaces the 39C3 run-locally fallback for the click game.
+- New slide "Keep Hacking!" with public practice targets, because MediClaim-Bot is not public. It keeps the warning to run vulnerable apps on `127.0.0.1` only on the Congress network.
 - OWASP A09 uses the official name *Security Logging & Alerting Failures*. The Top 10:2025 link points to top10.owasp.org.
 - Typos fixed ("Virtual - Escape Game", "retrival", the LLMjacking sentence). A 40C3 "Model Citizens" quote added to the agenda.
 - Rendered with the new 40C3 theme. `compact` slides map to the theme's compact style, and `.src` source lines are styled.

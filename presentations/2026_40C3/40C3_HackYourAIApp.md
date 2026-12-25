@@ -560,23 +560,21 @@ Step 2 — paste the value, then send the forged system role:
 
 <!-- _class: small -->
 
-# Try it Yourself!
+# Keep Hacking!
 
-MediClaim-Bot runs **completely local** on your laptop – no cloud, no API keys. Needs Docker and [Ollama](https://ollama.com):
+Now it's your turn. These are open to everyone and made to be broken:
 
-```bash
-git clone https://github.com/Phylu/mediclaim-bot && cd mediclaim-bot/mediclaim-bot
-OLLAMA_KEEP_ALIVE=60m ollama serve &
-ollama pull qwen2.5:1.5b && ollama pull nomic-embed-text
-ollama create qwen2.5-demo -f ollama/Modelfile.qwen2.5-demo
-docker compose up -d --build     # → http://127.0.0.1:3000
-```
+**In the browser**
 
-- **Demo users:** `anna`, `ben`, `clara`, `janosch` – password = username
-- **`SECURE_MODE=1`:** every attack surface switched to its hardened variant – try the same attacks again!
-- **Reset:** `docker compose down && docker compose up -d`
+- **Gandalf** – talk an LLM into revealing its password, level by level: https://play.lakera.ai/gandalf
+- **PortSwigger Web LLM attacks** – free labs on excessive agency and indirect prompt injection: https://portswigger.net/web-security/llm-attacks
 
-> ⚠️ Deliberately vulnerable: keep it on `127.0.0.1` – never expose it on the Congress network!
+**On your own laptop**
+
+- **Damn Vulnerable LLM Agent** – trick a chatbot agent into leaking other users' data: https://github.com/ReversecLabs/damn-vulnerable-llm-agent
+- **Vulnerable Click Game** – the classic web app from last year's workshop: https://github.com/Phylu/vulnerable-click-game
+
+> ⚠️ Deliberately vulnerable: keep local apps on `127.0.0.1` – never expose them on the Congress network!
 
 ---
 
@@ -608,4 +606,3 @@ docker compose up -d --build     # → http://127.0.0.1:3000
   https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
 - LLM Top 10 source text & framework mappings (Appendix A) –
   https://github.com/GenAI-Security-Project/GenAI-LLM-Top10
-- MediClaim-Bot – https://github.com/Phylu/mediclaim-bot
