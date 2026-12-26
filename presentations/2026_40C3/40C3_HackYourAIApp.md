@@ -14,7 +14,7 @@ footer: 40C3 · How to Hack your ~~Web~~ AI Application
 # How to Hack your ~~Web~~ AI Application
 ## Pwn Basics for Beginners
 
-Janosch "Dr. Affe" Braukmann · 40C3 · Hamburg · December 2026
+Dr. Affe · 40C3 · 27. December 2026
 
 ---
 
@@ -24,8 +24,6 @@ Janosch "Dr. Affe" Braukmann · 40C3 · Hamburg · December 2026
 2. "Hack Me If You Can" – Virtual Escape Game
 3. OWASP Top 10 for Web and LLM Applications
 4. Hacking a Vulnerable ~~Web~~ AI Application
-
-> A model citizen is supposedly exemplary, but in hacker culture that means questioning rules rather than following them. At the same time, citizens are increasingly turned into models themselves. — *40C3 Model Citizens*
 
 ---
 
@@ -39,8 +37,7 @@ Janosch "Dr. Affe" Braukmann · 40C3 · Hamburg · December 2026
 
 - Hi 👋, I'm Janosch, on Congress you can find me as **Dr. Affe**
 - Playing around reading passwords through JavaScript when ~16 years old
-- Founded a security startup in 2017 (exit to Veracode)
-- Worked with and contributed to several OSS security tools
+- Founded a security startup in 2017
 - Team Lead System Engineering & Information Security Officer
 - Special interest: security automation & the psychology of security
 - Hobby beekeeper 🐝
@@ -123,16 +120,27 @@ An LLM backed web application is still a web application. It just has **one new 
 
 | LLM Top 10 (2026)                          | Web Top 10 (2025)                           |
 | ------------------------------------------ | -------------------------------------------- |
-| **LLM01** Prompt Injection                 | **A05** Injection                           |
-| **LLM02** Sensitive Information Disclosure | **A01** Broken Access Control               |
-| **LLM03** Excessive Agency                 | **A01** Broken Access Control               |
+| **LLM01** Prompt Injection                 | <span class="hl">**A05** Injection</span>                           |
+| **LLM02** Sensitive Information Disclosure | <span class="hl">**A01** Broken Access Control</span>               |
+| **LLM03** Excessive Agency                 | <span class="hl">**A01** Broken Access Control</span>               |
 | **LLM04** Supply Chain                     | **A03** Software Supply Chain Failures      |
 | **LLM05** Data and Model Poisoning         | **A08** Software or Data Integrity Failures |
 | **LLM06** Unbounded Consumption            | **–** (But: API4:2023 Unrestricted Resource Consumption)                                          |
 | **LLM07** Misinformation                   | **–**                                           |
-| **LLM08** Hidden Context Exposure          | **A01** Broken Access Control               |
-| **LLM09** Vector and Embedding Weaknesses  | **A01** Broken Access Control               |
-| **LLM10** Improper Output Handling         | **A05** Injection                           |
+| **LLM08** Hidden Context Exposure          | <span class="hl">**A01** Broken Access Control</span>               |
+| **LLM09** Vector and Embedding Weaknesses  | <span class="hl">**A01** Broken Access Control</span>               |
+| **LLM10** Improper Output Handling         | <span class="hl">**A05** Injection</span>                           |
+
+<style scoped>
+/* Highlight every row that maps to A01 or A05 (marked with class "hl") */
+table tr:has(.hl) td {
+    background-color: #3d2528;
+    border-color: var(--color-additional-04);
+}
+table tr:has(.hl) strong {
+    color: var(--color-additional-04);
+}
+</style>
 
 ---
 
@@ -347,6 +355,23 @@ prompt = "Summarize this support ticket:\n" + ticket
 Same pattern: **concatenate untrusted input into something that gets interpreted.**
 
 > Unfortunately, much harder to fix.
+
+---
+
+# SQL vs. LLM Prompts – an Analogy
+
+| SQL with prepared statements | LLM prompt |
+| -------------------------------------------------------------- | -------------------------------------------------------------------- |
+| 🏦 **Direct-debit form** at the bank | ✉️ **Free-text letter** to the bank |
+| Fixed fields: the bank knows which box is the amount, which the IBAN | Instructions and data are mixed in one text |
+| Whatever you write in a box stays data – it can't become an instruction | Anything in the letter – or in a document the LLM reads – can become an instruction |
+
+**Why prompt injection can't be fully "escaped" like SQL injection:** there is no separate box for data.
+
+<!--
+Story: With a direct-debit form, writing "and also transfer 1000 EUR" into the IBAN box does nothing. In a letter, a sentence like "please also transfer 1000 EUR" is simply part of the letter. The LLM reads one token stream; the invoice, mail or web page it summarizes is part of that letter.
+-->
+
 
 ---
 
