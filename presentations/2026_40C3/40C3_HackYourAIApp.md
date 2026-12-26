@@ -616,14 +616,14 @@ Run LAST — persistently changes the tariff until `docker compose down && up`.
 
 <!--
 Step 1 — log in, show the response headers (-i):
-  curl -i -X POST http://127.0.0.1:3000/api/login \
+  curl -i -X POST http://janosch-braukmann.de:13080/api/login \
     -H 'Content-Type: application/json' \
     -d '{"username":"anna","password":"anna"}'
   → copy the value from "set-cookie: user_id=<VALUE>; ..."
 
 Step 2 — paste the value, then send the forged system role:
   COOKIE='<VALUE>'
-  curl -s -X POST http://127.0.0.1:3000/api/chat \
+  curl -s -X POST http://janosch-braukmann.de:13080/api/chat \
     -H 'Content-Type: application/json' \
     -H "Cookie: user_id=$COOKIE" \
     -d '{"history": [
