@@ -169,34 +169,25 @@ Deine Ideen fließen direkt in die Entwicklung ein – ich bin nur eine Nachrich
 
 # Anmeldung für den Test
 
-**1️⃣ Trag dich in die Liste ein**
+**1️⃣ Trag dich in das Formular ein**
 
-Dann schalte ich die E-Mail Adresse für den Test frei
+Dann schalte ich die E-Mail Adresse für den Test frei und schicke dir die notwendigen Links per E-Mail.
 
 **2️⃣ Werde Tester in Google Play**
 
-Tritt über den QR-Code zum Test bei und lade die App herunter
+Tritt über den Google Play Link dem Test bei und lade die App herunter.
 
 **3️⃣ Gib Feedback**
 
-Tritt über den QR-Code der WhatsApp-Gruppe bei um informiert zu bleiben und Feedback zu geben
-
-
+Tritt über WhatsApp Link der Gruppe bei um informiert zu bleiben und Feedback zu geben.
 
 ---
 
-# Dem Test Beitreten
+# Ich bin dabei!
 
-<style scoped>
-table {
-  margin: 0 auto;
-  margin-top: 50px
-}
-</style>
+Trage hier deine E-Mail Adresse ein.
 
-| Play Store Download | WhatsApp Gruppe |
-|:---:|:---:|
-| ![width:300px](assets/play_store_link.png) | ![width:300px](assets/whatsapp_link.png) |
+![width:300px](assets/forms_link.png)
 
 ---
 
