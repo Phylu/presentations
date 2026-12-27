@@ -484,6 +484,7 @@ Register your own account!
 - **Tools:** What can the assistant do, not just say? And for whom?
 - **Instructions:** What was the assistant told before you started typing?
 - **Invoice upload:** Who reads your PDF, and does it only contain an invoice?
+  Sample invoice text: `Invoice Professional Dental Cleaning (PZR): 200€`
 - **API:** The browser sends JSON. Which fields could you change?
 
 <!--
