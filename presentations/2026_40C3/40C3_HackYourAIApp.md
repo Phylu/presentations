@@ -455,6 +455,15 @@ And the LLM sits between **two** injection points:
 
 ---
 
+# MediClaim Is Offline Now
+
+**Reading this after the workshop?** MediClaim, the vulnerable insurance chatbot on the next slides, was **only available during the workshop**. The links no longer work.
+
+- The mission and all five attacks are still explained, so you can follow along
+- It may appear as a repository on [https://github.com/Phylu](https://github.com/Phylu) in the future – but no promises!
+
+---
+
 <!-- _class: cta -->
 
 # Hack MediClaim
@@ -484,6 +493,7 @@ Register your own account!
 - **Tools:** What can the assistant do, not just say? And for whom?
 - **Instructions:** What was the assistant told before you started typing?
 - **Invoice upload:** Who reads your PDF, and does it only contain an invoice?
+  Sample invoice text: `Invoice Professional Dental Cleaning (PZR): 200€`
 - **API:** The browser sends JSON. Which fields could you change?
 
 <!--
